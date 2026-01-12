@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+C# | .NET Core | Web API | Microservices | SQL | PostgreSQL | AWS | RESTful Services | Software Architecture<br><br>👋 Hello, I’m Akshay, a passionate Backend .NET Developer with over 3 years of professional experience in designing and developing scalable, secure, and high-performance backend systems.<br><br>I specialize in building robust REST APIs, microservices, and data-driven applications using C#, .NET Core, and SQL/PostgreSQL, helping organizations transform their business processes through technology.<br><br>Having worked at ICICI Lombard, I’ve contributed to key insurance platforms by developing critical backend services for Motor and Health Insurance systems, integrating multiple APIs, and optimizing database performance to handle high-volume transactions efficiently.<br><br>🚀 What I Do: Building Scalable Backend Systems<br>I focus on the complete backend development lifecycle from designing efficient database structures and implementing business logic to integrating third-party APIs and deploying services on cloud environments.<br><br>My core skills include:<br># Developing and maintaining RESTful APIs using .NET Core<br># Implementing Microservices Architecture for scalability and modularity<br># Utilizing Dependency Injection, Middleware, and Error Handling best practices<br># Managing and optimizing SQL / PostgreSQL queries and stored procedures<br># Working with AWS services for deployment and cloud integration<br><br>🎯 Who I Help: Enabling Businesses Through Reliable Backends<br>I help businesses strengthen their technical backbone by delivering systems that are fast, secure, and easy to scale. Whether it’s improving existing architecture, automating backend processes, or building APIs from scratch, I aim to deliver real business impact through code quality and system reliability.<br><br>⚙️ My Approach: Analytical | Dependable | Growth-Focused<br>I’m known for my logical thinking, structured problem-solving, and commitment to writing clean, maintainable code. I continuously explore modern development practices, design patterns, and cloud technologies to stay ahead in the evolving tech landscape.<br><br>🤝 Let’s Connect<br>If you’re looking for someone who can strengthen your backend architecture and build reliable digital foundations, I’d love to collaborate.<br><br>📧 Email: akshaysayre7@gmail.com<br>📱 Mobile: +91- 7999837990
 
-<!--
-**im4kshay/im4kshay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/akshay.sayre.9/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_im4kshay_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/im4kshay/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/sayre_akshay) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshaysayre7@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=im4kshay&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=im4kshay&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=im4kshay&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=im4kshay&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
